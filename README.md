@@ -1,7 +1,23 @@
-# Painel de Login com HTML e CSS
+# Tela de login a partir do Figma
 
-## Este painel de login foi inspirado em um template do Figma, usando somente HTML e CSS. O painel de login tem um design minimalista e moderno, com uma caixa centralizada com os campos de usuário e senha, e um botão de entrar. O painel de login também oferece opções para fazer login com redes sociais.
+Tela de login feita a partir de um template do Figma, só com HTML e CSS, para treinar fidelidade a um layout.
 
+**Teste online:** [devfernandes.com.br/projetos/paginaDeLogin/](https://devfernandes.com.br/projetos/paginaDeLogin/)
 
+![Tela do projeto](docs/tela.png)
 
-![Badge Finalizado](https://img.shields.io/static/v1?label=STATUS&message=Finalizado&color=GREEN&style=for-the-badge)
+## Funcionalidades
+
+- Caixa de login com e-mail, senha, "lembrar-me" e "esqueci minha senha".
+- Botão de entrar e opção de login com o Google.
+- Ilustração ao lado do formulário no computador e abaixo dele no celular.
+
+## Tecnologias
+
+HTML e CSS.
+
+## Como rodar
+
+Não precisa instalar nada: baixe o repositório e abra o `index.html` no navegador.
+
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
